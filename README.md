@@ -21,5 +21,6 @@ PC installed with SCILAB
 <img width="1078" height="831" alt="image" src="https://github.com/user-attachments/assets/0f962684-7e75-4b57-9414-47571f0e2482" />
 
 ## RESULT:
+<img width="1532" height="544" alt="image" src="https://github.com/user-attachments/assets/de8a8d35-2ef9-4106-836d-c1f48cbc7ef4" />
 Thus,  DFT using direct method for two given sequences were performed and its result was verified.
 
